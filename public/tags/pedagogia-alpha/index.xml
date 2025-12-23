@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Pedagogia Alpha on Marli dias Ribeiro Blog</title>
+    <link>/tags/pedagogia-alpha/</link>
+    <description>Recent content in Pedagogia Alpha on Marli dias Ribeiro Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>pt-br</language>
+    <managingEditor>youremail@example.com (Marli dias Ribeiro)</managingEditor>
+    <webMaster>youremail@example.com (Marli dias Ribeiro)</webMaster>
+    <copyright>© 2025 Marli dias Ribeiro</copyright>
+    <lastBuildDate>Tue, 21 May 2024 10:00:00 -0300</lastBuildDate><atom:link href="/tags/pedagogia-alpha/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Nas trilhas com o Lobo Guará: Construindo saberes e semeando sonhos na perspectiva da distorção idade-série</title>
+      <link>/posts/nas-trilhas-do-lobo-guara/</link>
+      <pubDate>Tue, 21 May 2024 10:00:00 -0300</pubDate>
+      <author>youremail@example.com (Marli dias Ribeiro)</author>
+      <guid>/posts/nas-trilhas-do-lobo-guara/</guid>
+      <description>Apresentação do livro &amp;lsquo;Nas trilhas com o Lobo-Guará&amp;rsquo;, uma obra que reúne ensaios sobre ensino e aprendizagem na comunidade escolar, abordando a distorção idade-série pela ótica da experiência vivida e da esperança transformadora.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="/posts/nas-trilhas-do-lobo-guara/featured%20.png" />
+    </item>
+    
+  </channel>
+</rss>

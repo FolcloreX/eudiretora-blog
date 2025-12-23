@@ -1,0 +1,10 @@
+# Pastas e arquivos de build do Hugo
+/public/
+/resources/
+
+# Se você estiver usando módulos do Hugo
+/hugo_cache/
+
+# Arquivos de configuração local/secreta
+config.local.toml
+config.local.yaml

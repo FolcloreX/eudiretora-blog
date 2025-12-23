@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Livro on Marli dias Ribeiro Blog</title>
+    <link>/tags/livro/</link>
+    <description>Recent content in Livro on Marli dias Ribeiro Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>pt-br</language>
+    <managingEditor>youremail@example.com (Marli dias Ribeiro)</managingEditor>
+    <webMaster>youremail@example.com (Marli dias Ribeiro)</webMaster>
+    <copyright>© 2025 Marli dias Ribeiro</copyright>
+    <lastBuildDate>Thu, 21 Nov 2024 10:00:00 -0300</lastBuildDate><atom:link href="/tags/livro/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Equidade na Educação: Um Caminho para Evitar a Cultura do Fracasso Escolar</title>
+      <link>/posts/equidade-na-educa%C3%A7%C3%A3o/</link>
+      <pubDate>Thu, 21 Nov 2024 10:00:00 -0300</pubDate>
+      <author>youremail@example.com (Marli dias Ribeiro)</author>
+      <guid>/posts/equidade-na-educa%C3%A7%C3%A3o/</guid>
+      <description>A equidade é essencial para uma educação inclusiva e eficaz, reconhecendo as diferentes necessidades dos alunos. Este artigo aborda como ela pode quebrar o ciclo da Cultura do Fracasso Escolar.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="/posts/equidade-na-educa%C3%A7%C3%A3o/featured.jpg" />
+    </item>
+    
+    <item>
+      <title>A Distorção Idade-Série no Brasil: Um Desafio para a Educação</title>
+      <link>/posts/distor%C3%A7ao-idade-serie/</link>
+      <pubDate>Fri, 04 Oct 2024 10:00:00 -0300</pubDate>
+      <author>youremail@example.com (Marli dias Ribeiro)</author>
+      <guid>/posts/distor%C3%A7ao-idade-serie/</guid>
+      <description>Análise das causas, consequências e impactos da distorção idade-série no Brasil, um obstáculo persistente que impede muitos jovens de alcançar seu potencial na educação.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="/posts/distor%C3%A7ao-idade-serie/featured.png" />
+    </item>
+    
+    <item>
+      <title>Nas trilhas com o Lobo Guará: Construindo saberes e semeando sonhos na perspectiva da distorção idade-série</title>
+      <link>/posts/nas-trilhas-do-lobo-guara/</link>
+      <pubDate>Tue, 21 May 2024 10:00:00 -0300</pubDate>
+      <author>youremail@example.com (Marli dias Ribeiro)</author>
+      <guid>/posts/nas-trilhas-do-lobo-guara/</guid>
+      <description>Apresentação do livro &amp;lsquo;Nas trilhas com o Lobo-Guará&amp;rsquo;, uma obra que reúne ensaios sobre ensino e aprendizagem na comunidade escolar, abordando a distorção idade-série pela ótica da experiência vivida e da esperança transformadora.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="/posts/nas-trilhas-do-lobo-guara/featured%20.png" />
+    </item>
+    
+    <item>
+      <title>Pobreza Menstrual: Narrativas e Memórias de um Fluxo de Amor – Por que precisamos conversar sobre a pobreza menstrual?</title>
+      <link>/posts/pobreza-menstrual/</link>
+      <pubDate>Wed, 01 May 2024 10:00:00 -0300</pubDate>
+      <author>youremail@example.com (Marli dias Ribeiro)</author>
+      <guid>/posts/pobreza-menstrual/</guid>
+      <description>Análise da pobreza menstrual no Brasil e apresentação da obra literária &amp;lsquo;Narrativas e Memórias de um fluxo de amor&amp;rsquo;, que reúne escritoras em prol da dignidade feminina e da campanha &amp;lsquo;Adote um Ciclo&amp;rsquo;.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="/posts/pobreza-menstrual/featured.jpg" />
+    </item>
+    
+  </channel>
+</rss>

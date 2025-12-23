@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Escrita on Marli dias Ribeiro Blog</title>
+    <link>/tags/escrita/</link>
+    <description>Recent content in Escrita on Marli dias Ribeiro Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>pt-br</language>
+    <managingEditor>youremail@example.com (Marli dias Ribeiro)</managingEditor>
+    <webMaster>youremail@example.com (Marli dias Ribeiro)</webMaster>
+    <copyright>© 2025 Marli dias Ribeiro</copyright>
+    <lastBuildDate>Tue, 12 Feb 2019 00:00:00 +0000</lastBuildDate><atom:link href="/tags/escrita/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Por uma escrita rebelde</title>
+      <link>/livros/por-uma-escrita-rebelde/</link>
+      <pubDate>Tue, 12 Feb 2019 00:00:00 +0000</pubDate>
+      <author>youremail@example.com (Marli dias Ribeiro)</author>
+      <guid>/livros/por-uma-escrita-rebelde/</guid>
+      <description>Escrever, ler e ter livros foi e sempre será um ato de rebeldia, um movimento de contestação que precisamos construir e reconstruir.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="/livros/por-uma-escrita-rebelde/featured-escrita-rebelde-capa.jpg" />
+    </item>
+    
+  </channel>
+</rss>

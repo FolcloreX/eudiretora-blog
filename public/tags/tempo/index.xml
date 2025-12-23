@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tempo on Marli dias Ribeiro Blog</title>
+    <link>/tags/tempo/</link>
+    <description>Recent content in Tempo on Marli dias Ribeiro Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>pt-br</language>
+    <managingEditor>youremail@example.com (Marli dias Ribeiro)</managingEditor>
+    <webMaster>youremail@example.com (Marli dias Ribeiro)</webMaster>
+    <copyright>© 2025 Marli dias Ribeiro</copyright>
+    <lastBuildDate>Sat, 01 Jun 2024 10:00:00 -0300</lastBuildDate><atom:link href="/tags/tempo/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Reflexões sobre Técnica, Tempo, Emoção, Servidão</title>
+      <link>/posts/reflexoes-sobre-tecnica/</link>
+      <pubDate>Sat, 01 Jun 2024 10:00:00 -0300</pubDate>
+      <author>youremail@example.com (Marli dias Ribeiro)</author>
+      <guid>/posts/reflexoes-sobre-tecnica/</guid>
+      <description>Uma análise instigante inspirada em Milton Santos sobre a indissociabilidade entre técnica, tempo e emoção, e como a força do capitalismo globalizado molda o espaço, o território e a servidão voluntária.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="/posts/reflexoes-sobre-tecnica/featured.jpg" />
+    </item>
+    
+  </channel>
+</rss>

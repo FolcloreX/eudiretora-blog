@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Reflexões on Marli dias Ribeiro Blog</title>
+    <link>/categories/reflex%C3%B5es/</link>
+    <description>Recent content in Reflexões on Marli dias Ribeiro Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>pt-br</language>
+    <managingEditor>youremail@example.com (Marli dias Ribeiro)</managingEditor>
+    <webMaster>youremail@example.com (Marli dias Ribeiro)</webMaster>
+    <copyright>© 2025 Marli dias Ribeiro</copyright>
+    <lastBuildDate>Thu, 26 Dec 2024 10:00:00 -0300</lastBuildDate><atom:link href="/categories/reflex%C3%B5es/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Natal: Tempo de Renascer</title>
+      <link>/posts/natal-tempo-de-renascer/</link>
+      <pubDate>Thu, 26 Dec 2024 10:00:00 -0300</pubDate>
+      <author>youremail@example.com (Marli dias Ribeiro)</author>
+      <guid>/posts/natal-tempo-de-renascer/</guid>
+      <description>Uma reflexão sobre o verdadeiro significado do Natal, a simplicidade do presépio e o chamado para renascermos em paz e humanidade.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="/posts/natal-tempo-de-renascer/featured.jpg" />
+    </item>
+    
+    <item>
+      <title>Reflexões sobre Técnica, Tempo, Emoção, Servidão</title>
+      <link>/posts/reflexoes-sobre-tecnica/</link>
+      <pubDate>Sat, 01 Jun 2024 10:00:00 -0300</pubDate>
+      <author>youremail@example.com (Marli dias Ribeiro)</author>
+      <guid>/posts/reflexoes-sobre-tecnica/</guid>
+      <description>Uma análise instigante inspirada em Milton Santos sobre a indissociabilidade entre técnica, tempo e emoção, e como a força do capitalismo globalizado molda o espaço, o território e a servidão voluntária.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="/posts/reflexoes-sobre-tecnica/featured.jpg" />
+    </item>
+    
+    <item>
+      <title>Sobre Pesadelos e Sonhos</title>
+      <link>/posts/sobre-pesadelos-e-sonhos/</link>
+      <pubDate>Fri, 16 Feb 2024 10:00:00 -0300</pubDate>
+      <author>youremail@example.com (Marli dias Ribeiro)</author>
+      <guid>/posts/sobre-pesadelos-e-sonhos/</guid>
+      <description>Uma reflexão sobre a incerteza do mundo pós-moderno e a necessidade urgente de os educadores questionarem suas práticas diante da fluidez da informação, transitando entre o velho e o novo tempo.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="/posts/sobre-pesadelos-e-sonhos/featured.jpg" />
+    </item>
+    
+  </channel>
+</rss>

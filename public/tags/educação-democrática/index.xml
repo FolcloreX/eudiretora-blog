@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Educação Democrática on Marli dias Ribeiro Blog</title>
+    <link>/tags/educa%C3%A7%C3%A3o-democr%C3%A1tica/</link>
+    <description>Recent content in Educação Democrática on Marli dias Ribeiro Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>pt-br</language>
+    <managingEditor>youremail@example.com (Marli dias Ribeiro)</managingEditor>
+    <webMaster>youremail@example.com (Marli dias Ribeiro)</webMaster>
+    <copyright>© 2025 Marli dias Ribeiro</copyright>
+    <lastBuildDate>Mon, 01 Jan 2024 00:00:00 +0000</lastBuildDate><atom:link href="/tags/educa%C3%A7%C3%A3o-democr%C3%A1tica/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>O Menino da Última Carteira</title>
+      <link>/livros/menino-da-ultima-carteira/</link>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+      <author>youremail@example.com (Marli dias Ribeiro)</author>
+      <guid>/livros/menino-da-ultima-carteira/</guid>
+      <description>Da invisibilidade à superação da Pedagogia do Fracasso Escolar. Um estudo sobre como a gestão democrática pode reduzir a distorção idade-série.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="/livros/menino-da-ultima-carteira/featured.png" />
+    </item>
+    
+  </channel>
+</rss>

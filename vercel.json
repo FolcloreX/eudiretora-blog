@@ -1,0 +1,10 @@
+{
+  "build": {
+    "env": {
+      "HUGO_VERSION": "0.152.2",
+      "GO_VERSION": "1.25.3"
+    }
+  },
+  "buildCommand": "hugo --gc --minify && npx pagefind --site public",
+  "outputDirectory": "public"
+}

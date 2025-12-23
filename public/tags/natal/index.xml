@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Natal on Marli dias Ribeiro Blog</title>
+    <link>/tags/natal/</link>
+    <description>Recent content in Natal on Marli dias Ribeiro Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>pt-br</language>
+    <managingEditor>youremail@example.com (Marli dias Ribeiro)</managingEditor>
+    <webMaster>youremail@example.com (Marli dias Ribeiro)</webMaster>
+    <copyright>© 2025 Marli dias Ribeiro</copyright>
+    <lastBuildDate>Thu, 26 Dec 2024 10:00:00 -0300</lastBuildDate><atom:link href="/tags/natal/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Natal: Tempo de Renascer</title>
+      <link>/posts/natal-tempo-de-renascer/</link>
+      <pubDate>Thu, 26 Dec 2024 10:00:00 -0300</pubDate>
+      <author>youremail@example.com (Marli dias Ribeiro)</author>
+      <guid>/posts/natal-tempo-de-renascer/</guid>
+      <description>Uma reflexão sobre o verdadeiro significado do Natal, a simplicidade do presépio e o chamado para renascermos em paz e humanidade.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="/posts/natal-tempo-de-renascer/featured.jpg" />
+    </item>
+    
+  </channel>
+</rss>

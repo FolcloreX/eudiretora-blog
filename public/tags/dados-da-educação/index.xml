@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Dados Da Educação on Marli dias Ribeiro Blog</title>
+    <link>/tags/dados-da-educa%C3%A7%C3%A3o/</link>
+    <description>Recent content in Dados Da Educação on Marli dias Ribeiro Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>pt-br</language>
+    <managingEditor>youremail@example.com (Marli dias Ribeiro)</managingEditor>
+    <webMaster>youremail@example.com (Marli dias Ribeiro)</webMaster>
+    <copyright>© 2025 Marli dias Ribeiro</copyright>
+    <lastBuildDate>Fri, 04 Oct 2024 10:00:00 -0300</lastBuildDate><atom:link href="/tags/dados-da-educa%C3%A7%C3%A3o/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>A Distorção Idade-Série no Brasil: Um Desafio para a Educação</title>
+      <link>/posts/distor%C3%A7ao-idade-serie/</link>
+      <pubDate>Fri, 04 Oct 2024 10:00:00 -0300</pubDate>
+      <author>youremail@example.com (Marli dias Ribeiro)</author>
+      <guid>/posts/distor%C3%A7ao-idade-serie/</guid>
+      <description>Análise das causas, consequências e impactos da distorção idade-série no Brasil, um obstáculo persistente que impede muitos jovens de alcançar seu potencial na educação.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="/posts/distor%C3%A7ao-idade-serie/featured.png" />
+    </item>
+    
+  </channel>
+</rss>

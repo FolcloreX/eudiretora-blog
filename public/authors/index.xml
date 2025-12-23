@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Authors on Marli dias Ribeiro Blog</title>
+    <link>/authors/</link>
+    <description>Recent content in Authors on Marli dias Ribeiro Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>pt-br</language>
+    <managingEditor>youremail@example.com (Marli dias Ribeiro)</managingEditor>
+    <webMaster>youremail@example.com (Marli dias Ribeiro)</webMaster>
+    <copyright>© 2025 Marli dias Ribeiro</copyright>
+    <lastBuildDate>Tue, 12 Feb 2019 00:00:00 +0000</lastBuildDate><atom:link href="/authors/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Marli Dias Ribeiro</title>
+      <link>/authors/marli-dias-ribeiro/</link>
+      <pubDate>Tue, 12 Feb 2019 00:00:00 +0000</pubDate>
+      <author>youremail@example.com (Marli dias Ribeiro)</author>
+      <guid>/authors/marli-dias-ribeiro/</guid>
+      <description></description>
+      
+    </item>
+    
+  </channel>
+</rss>
